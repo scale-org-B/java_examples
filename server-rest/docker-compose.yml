@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  server-rest-prod:
+    container_name: server-rest-prod
+    build:
+      context: .
+      target: production
+    ports:
+    - ${PORT_APP_PROD}:8080
